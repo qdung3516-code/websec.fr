@@ -2,7 +2,7 @@
 
 > **Chủ đề:** PHP Filter Bypass · `eval()` Code Injection · `stripcslashes` Hex Encoding
 > **Nền tảng:** [websec.fr](https://websec.fr/)
-> **Tác giả write-up:** Dương Quang Dũng
+> **Tác giả write-up:** wduwdu
 > **Ngày:** 16/12/2026
 
 ---
@@ -160,6 +160,6 @@ Flag: ****************
 
 **— Hết write-up —**
 
-*Made with ☕ by Dương Quang Dũng*
+*Made with ☕ by wduwdu*
 
 </div>
